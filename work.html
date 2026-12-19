@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Work | Srujana</title>
+  <meta name="description" content="Selected performance, branding and creative work by Srujana.">
+  <meta property="og:title" content="Work | Srujana">
+  <meta property="og:description" content="Selected performance, branding and creative work by Srujana.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#10201f">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23f1c453'/%3E%3Cpath d='M26 6h12v26H26zM26 14h12M26 32l6 24 6-24M32 40v9' transform='rotate(40 32 32)' fill='none' stroke='%2310201f' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&family=Geist+Mono:wght@400;600&family=Inter:wght@400;600;700&family=Homemade+Apple&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Filter references stay inline so "#id" always resolves against this document. -->
+  <style>
+    .doodle { filter: url(#wobble-a); }
+    @keyframes boil { 0% { filter: url(#wobble-a); } 33% { filter: url(#wobble-b); } 66% { filter: url(#wobble-c); } }
+    @media (prefers-reduced-motion: no-preference) {
+      .nav a:hover .doodle { animation: boil .7s step-end infinite; }
+    }
+  </style>
+</head>
+<body class="work-page">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <filter id="wobble-a" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="5" xChannelSelector="R" yChannelSelector="G"/></filter>
+    <filter id="wobble-b" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="11" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="5" xChannelSelector="R" yChannelSelector="G"/></filter>
+    <filter id="wobble-c" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="23" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="5" xChannelSelector="R" yChannelSelector="G"/></filter>
+  </svg>
+
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="face" href="index.html" aria-label="Home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M26 6h12v26H26zM26 14h12M26 32l6 24 6-24M32 40v9"/></svg>
+    </a>
+    <nav aria-label="Sections">
+      <a href="index.html#about">about<span class="pop" data-doodle="sparkles"></span></a>
+      <a href="work.html" aria-current="page">work<span class="pop" data-doodle="bolt"></span></a>
+      <a href="index.html#connect">connect<span class="pop" data-doodle="plane"></span></a>
+      <a href="#" id="nav-resume"><span class="lbl">resume</span><span class="pop" data-doodle="doc"></span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <header class="work-hero wrap">
+      <p class="kicker">Selected work</p>
+      <h1>Three beliefs, and <em>the work behind them.</em></h1>
+      <ul class="socials" id="jump" aria-label="Jump to a chapter">
+        <li><a href="#performance">01 Performance &amp; Growth Marketing</a></li>
+        <li><a href="#branding">02 GTM, Brand &amp; Advertising</a></li>
+        <li><a href="#creative">03 Creative Direction &amp; Integrated Marketing</a></li>
+      </ul>
+    </header>
+
+    <!-- Three chapters, rendered from content.js -->
+    <div id="work" class="work"></div>
+
+    <section class="work-end wrap">
+      <p>Like what you see?</p>
+      <a class="chat-link" href="index.html#connect">let's chat!
+        <svg class="doodle" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 34c14-6 30-8 46-6M40 14l16 14-14 16"/></svg>
+      </a>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <span id="footer-name">Srujana</span>
+    <span>vibe coded with care, and a lot of coffee</span>
+    <a href="index.html">← back home</a>
+  </footer>
+
+  <script src="content.js"></script>
+  <script src="assets/resume-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
